@@ -1,0 +1,85 @@
+---
+title: "Oʻquvchini boshqa guruhga koʻchirish"
+sidebarTitle: "Oʻquvchini koʻchirish"
+description: "Oʻquvchini bir guruhdan boshqasiga koʻchiring va uning invoyslari, hamyoni hamda oʻqituvchilar ish haqiga nima boʻlishini bilib oling."
+icon: "arrow-right-left"
+keywords:
+  - "oʻquvchini koʻchirish"
+  - "guruhni almashtirish"
+  - "boshqa guruhga oʻtkazish"
+---
+
+import RoleHint from "/snippets/uz/role-hint.mdx";
+
+Oʻquvchi boshqa guruhga oʻtayotgan boʻlsa — masalan, vaqt toʻgʻri kelmagani yoki darajasi oʻzgargani uchun — uni koʻchiring. Cohort bir yoʻla eski guruhdagi qabulni yakunlaydi, yangi guruhda yangi qabul ochadi va hisob-kitobni qayta hisoblaydi.
+
+Standart holatda oʻquvchini koʻchirishni egasi va administrator qila oladi.
+
+<RoleHint />
+
+## Boshlashdan oldin
+
+- Oʻquvchining qabuli **Faol** holatida boʻlishi kerak. Toʻxtatilgan oʻquvchini koʻchirib boʻlmaydi. [Qabulni toʻxtatish, chiqarish yoki qayta faollashtirish](/uz/admin/groups/suspend-drop-or-reactivate-an-enrollment) sahifasiga qarang.
+- Yangi guruh **Rejalashtirilgan** yoki **Faol** holatida boʻlishi va unda boʻsh oʻrin boʻlishi kerak.
+- Agar oʻquvchining joriy davr uchun invoysi hali **Qoralama** boʻlsa, avval [uni chiqaring](/uz/admin/invoices/issue-an-invoice).
+
+## Qadamlar
+
+<Steps>
+  <Step title="Oʻquvchi qatorini oching">
+    Yon menyuda **Guruhlar** boʻlimini oching, oʻquvchining hozirgi guruhini tanlang, soʻng **Oʻquvchilar** boʻlimida oʻquvchi qatoridagi ⋯ tugmasini bosing.
+
+    Oʻquvchi sahifasidan ham boshlash mumkin: **Qabullar** boʻlimida guruh qatoridagi ⋯ tugmasini bosing.
+  </Step>
+  <Step title="Yangi guruhni tanlang">
+    **Boshqa guruhga koʻchirish**ni tanlang, soʻng **Yangi guruh**ni tanlang. Guruh yoki kurs nomi boʻyicha qidirish mumkin. Oʻquvchi allaqachon oʻqiyotgan guruhlar **Allaqachon shu guruhda** deb belgilangan va ularni tanlab boʻlmaydi. Yangi guruh boshqa filialda boʻlishi mumkin.
+  </Step>
+  <Step title="Koʻchirish sanasini belgilang">
+    **Koʻchirish sanasi** — oʻquvchining yangi guruhdagi birinchi kuni. Eski guruhdagi oxirgi kuni — undan oldingi kun.
+
+    Sana bugun yoki oʻtgan kun boʻlishi mumkin, lekin kelajakdagi kun emas. U oʻquvchi qabul qilingan kundan keyin boʻlishi va joriy hisob davri boshlanishidan oldin boʻlmasligi kerak.
+  </Step>
+  <Step title="Sababini yozing">
+    Xohlasangiz, **Sabab (ixtiyoriy)** maydonini toʻldiring. U kredit-notada koʻrsatiladi.
+
+    **Keyingi**ni tanlang.
+  </Step>
+  <Step title="Koʻchirishni koʻrib chiqing">
+    Hech narsa saqlanmasdan oldin Cohort aynan nima boʻlishini koʻrsatadi:
+
+    - **Guruhlar va sanalar**: oʻquvchining eski guruhdagi oxirgi va yangi guruhdagi birinchi kuni, boʻsh oʻrinlar va jadvaldagi toʻqnashuvlar
+    - **Hisob-kitob**: eski guruh uchun qaytariladigan summa, yangi guruh invoysi va hozir toʻlanadigan summa
+    - **Oʻqituvchilar ish haqi**: oʻqituvchilar oʻqish toʻlovidan ulush olsa, ularning ish haqi qanday oʻzgarishi
+
+    Agar yangi guruh darslari oʻquvchining boshqa guruhi bilan toʻqnashsa, oʻquvchi toʻqnashgan darslardan faqat bittasiga qatnasha olishini tasdiqlovchi belgini qoʻying.
+
+    Agar **Koʻchirib boʻlmaydi** chiqsa, sababi uning ostida yozilgan. Boshqa guruh yoki sanani tanlash uchun **Orqaga**ni tanlang.
+  </Step>
+  <Step title="Tasdiqlang">
+    **Koʻchirishni tasdiqlash**ni tanlang. Cohort nimalar yozilganini koʻrsatadi: har bir yangi invoys yonida **Invoysni ochish** va **Yangi guruhni ochish** tugmalari boʻladi.
+
+    <Warning>
+      Koʻchirish invoyslar va oʻquvchi hamyoni oʻrtasida pul harakatlantiradi va uni ortga qaytarib boʻlmaydi. Tasdiqlashdan oldin **Hisob-kitob** boʻlimini diqqat bilan tekshiring.
+    </Warning>
+  </Step>
+</Steps>
+
+## Koʻchirishdan keyin nima boʻladi
+
+- *Qabullar.* Eski qabul **Koʻchirilgan** holatiga oʻtadi. Oʻquvchida yangi guruhda koʻchirish sanasidan boshlanadigan **Faol** qabul paydo boʻladi.
+- *Hisob-kitob.* Koʻchirish sanasidan oldingi kungacha oʻquvchi eski guruh narxida, koʻchirish sanasidan boshlab esa yangi guruh narxida toʻlaydi:
+  - Eski guruh invoysining ishlatilmagan qismi kredit-nota bilan qaytariladi. Oʻquvchi bundan ortiqcha toʻlagan pul uning [hamyoni](/uz/admin/students/student-wallet)ga tushadi.
+  - Yangi guruh uchun shu davrning qolgan qismiga invoys darhol chiqariladi. Markazingizning billing siyosati hamyon mablagʻini avtomatik qoʻllasa, hamyon imkon qadar toʻlaydi.
+  - Agar markazingiz invoyslarni oldindan emas, darslardan keyin chiqarsa, koʻchirish paytida hech narsa hisoblanmaydi. Ikkala guruh ham odatdagidek hisoblanadi.
+- *Qarz.* Eski guruhning toʻlanmagan invoyslari eslatmalari va penyalari bilan ochiq qoladi.
+- *Chegirmalar.* Doimiy chegirmalar yangi guruhga oʻtmaydi. Ular koʻrib chiqishda roʻyxat qilib koʻrsatiladi, shunda ularni yangi qabulga [qaytadan berishingiz](/uz/admin/students/standing-discount) mumkin.
+- *Davomat va baholar* eski guruhda qoladi.
+
+<Note>
+  Agar koʻchirish allaqachon yakunlangan yoki toʻlangan oy uchun oʻqituvchi ish haqini oʻzgartirsa, u rad etiladi. Kechroq koʻchirish sanasini tanlang yoki avval oʻsha oyning ish haqini qayta oching.
+</Note>
+
+## Keyingi qadam
+
+- [Doimiy chegirma berish](/uz/admin/students/standing-discount)
+- [Oʻquvchi profili](/uz/admin/students/student-profile)

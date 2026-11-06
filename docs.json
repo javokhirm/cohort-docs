@@ -96,8 +96,10 @@
                                 "group": "Guruhlar",
                                 "pages": [
                                     "uz/admin/groups/add-a-group",
+                                    "uz/admin/groups/mark-a-group-as-active",
                                     "uz/admin/groups/enroll-students",
                                     "uz/admin/groups/suspend-drop-or-reactivate-an-enrollment",
+                                    "uz/admin/groups/transfer-a-student",
                                     "uz/admin/groups/complete-or-cancel-a-group",
                                     "uz/admin/groups/grading-scales"
                                 ]
@@ -108,6 +110,7 @@
                                     "uz/admin/invoices/how-invoicing-works",
                                     "uz/admin/invoices/create-an-invoice",
                                     "uz/admin/invoices/issue-an-invoice",
+                                    "uz/admin/invoices/download-an-invoice-pdf",
                                     "uz/admin/invoices/record-a-payment",
                                     "uz/admin/invoices/apply-a-discount",
                                     "uz/admin/invoices/apply-wallet-credit",
@@ -219,8 +222,10 @@
                                 "group": "Группы",
                                 "pages": [
                                     "ru/admin/groups/add-a-group",
+                                    "ru/admin/groups/mark-a-group-as-active",
                                     "ru/admin/groups/enroll-students",
                                     "ru/admin/groups/suspend-drop-or-reactivate-an-enrollment",
+                                    "ru/admin/groups/transfer-a-student",
                                     "ru/admin/groups/complete-or-cancel-a-group",
                                     "ru/admin/groups/grading-scales"
                                 ]
@@ -231,6 +236,7 @@
                                     "ru/admin/invoices/how-invoicing-works",
                                     "ru/admin/invoices/create-an-invoice",
                                     "ru/admin/invoices/issue-an-invoice",
+                                    "ru/admin/invoices/download-an-invoice-pdf",
                                     "ru/admin/invoices/record-a-payment",
                                     "ru/admin/invoices/apply-a-discount",
                                     "ru/admin/invoices/apply-wallet-credit",
@@ -342,8 +348,10 @@
                                 "group": "Groups",
                                 "pages": [
                                     "en/admin/groups/add-a-group",
+                                    "en/admin/groups/mark-a-group-as-active",
                                     "en/admin/groups/enroll-students",
                                     "en/admin/groups/suspend-drop-or-reactivate-an-enrollment",
+                                    "en/admin/groups/transfer-a-student",
                                     "en/admin/groups/complete-or-cancel-a-group",
                                     "en/admin/groups/grading-scales"
                                 ]
@@ -354,6 +362,7 @@
                                     "en/admin/invoices/how-invoicing-works",
                                     "en/admin/invoices/create-an-invoice",
                                     "en/admin/invoices/issue-an-invoice",
+                                    "en/admin/invoices/download-an-invoice-pdf",
                                     "en/admin/invoices/record-a-payment",
                                     "en/admin/invoices/apply-a-discount",
                                     "en/admin/invoices/apply-wallet-credit",

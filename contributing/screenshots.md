@@ -33,8 +33,7 @@ Brand assets and language-neutral images go in `images/brand/`.
 3. Light theme, browser zoom 100%, window about 1440×900.
 4. Crop to the part that matters, plus enough surrounding UI to find it. No full-screen
    captures of an empty page.
-5. Save as PNG. Keep files under ~300 KB (compress with ImageOptim or `pngquant` if needed).
-   Mintlify's hard limit is 20 MB, but large images slow the page down on mobile.
+5. Save as PNG. Mintlify's hard limit is 20 MB, but large images slow the page down on mobile. So, compress with ImageOptim or `pngquant` if needed
 
 ## How to embed
 

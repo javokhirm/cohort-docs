@@ -69,7 +69,7 @@ document them as working:
 - There are no screens to create assessments or report cards. Teachers give per-lesson marks.
 - There's no self sign-up and no self-service password reset.
 - Disabled or not-yet-wired controls:
-  - invoice detail: send reminder and download PDF
+  - invoice detail: send reminder
   - student actions menu: send message and create invoice
   - staff: send message and the Activity tab
   - the header notification bell
