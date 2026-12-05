@@ -76,6 +76,7 @@
                                     "uz/admin/students/guardians",
                                     "uz/admin/students/student-profile",
                                     "uz/admin/students/student-wallet",
+                                    "uz/admin/students/student-coins",
                                     "uz/admin/students/standing-discount",
                                     "uz/admin/students/view-as-student"
                                 ]
@@ -141,6 +142,21 @@
                                 "pages": ["uz/admin/expenses/record-an-expense"]
                             },
                             {
+                                "group": "Tangalar",
+                                "pages": [
+                                    "uz/admin/coins/how-coins-work",
+                                    "uz/admin/coins/set-up-coins"
+                                ]
+                            },
+                            {
+                                "group": "Sovgʻalar",
+                                "pages": ["uz/admin/rewards/add-a-reward"]
+                            },
+                            {
+                                "group": "Sovgʻa buyurtmalari",
+                                "pages": ["uz/admin/reward-orders/hand-over-or-cancel-an-order"]
+                            },
+                            {
                                 "group": "Filiallar",
                                 "pages": [
                                     "uz/admin/branches/how-branches-work",
@@ -202,6 +218,7 @@
                                     "ru/admin/students/guardians",
                                     "ru/admin/students/student-profile",
                                     "ru/admin/students/student-wallet",
+                                    "ru/admin/students/student-coins",
                                     "ru/admin/students/standing-discount",
                                     "ru/admin/students/view-as-student"
                                 ]
@@ -267,6 +284,21 @@
                                 "pages": ["ru/admin/expenses/record-an-expense"]
                             },
                             {
+                                "group": "Монеты",
+                                "pages": [
+                                    "ru/admin/coins/how-coins-work",
+                                    "ru/admin/coins/set-up-coins"
+                                ]
+                            },
+                            {
+                                "group": "Награды",
+                                "pages": ["ru/admin/rewards/add-a-reward"]
+                            },
+                            {
+                                "group": "Заказы наград",
+                                "pages": ["ru/admin/reward-orders/hand-over-or-cancel-an-order"]
+                            },
+                            {
                                 "group": "Филиалы",
                                 "pages": [
                                     "ru/admin/branches/how-branches-work",
@@ -328,6 +360,7 @@
                                     "en/admin/students/guardians",
                                     "en/admin/students/student-profile",
                                     "en/admin/students/student-wallet",
+                                    "en/admin/students/student-coins",
                                     "en/admin/students/standing-discount",
                                     "en/admin/students/view-as-student"
                                 ]
@@ -391,6 +424,21 @@
                             {
                                 "group": "Expenses",
                                 "pages": ["en/admin/expenses/record-an-expense"]
+                            },
+                            {
+                                "group": "Coins",
+                                "pages": [
+                                    "en/admin/coins/how-coins-work",
+                                    "en/admin/coins/set-up-coins"
+                                ]
+                            },
+                            {
+                                "group": "Rewards",
+                                "pages": ["en/admin/rewards/add-a-reward"]
+                            },
+                            {
+                                "group": "Reward orders",
+                                "pages": ["en/admin/reward-orders/hand-over-or-cancel-an-order"]
                             },
                             {
                                 "group": "Branches",

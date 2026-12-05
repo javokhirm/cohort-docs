@@ -1,0 +1,69 @@
+---
+title: "How coins work"
+description: "How students earn coins for lessons, marks and payments, when coins appear, and why they are sometimes taken back."
+icon: "coins"
+keywords:
+  - "points"
+  - "gamification"
+  - "motivation"
+  - "bonus"
+  - "rewards"
+---
+
+Coins are points that students earn for coming to lessons, getting good marks and paying their invoices on time. Students then swap them for rewards your center offers, like merch or a movie night. Coins aren't money and have nothing to do with the student's wallet.
+
+Coins are off until an owner or an admin switches them on. See [set up coins](/en/admin/coins/set-up-coins).
+
+## What earns coins
+
+Your center has three kinds of earning rules, on the **Coins** page in the sidebar. Each rule has its own switch and its own number of coins.
+
+| Rule | Pays when | Starts at |
+| --- | --- | --- |
+| **Came to the lesson** | The student was marked present | 5 coins, on |
+| **Came late** | The student was marked late | 3 coins, on |
+| **Excused absence** | The student was absent with a good reason | 0 coins, off |
+| Mark ranges | The lesson mark falls inside a range | 90–100% → 10 coins, 70–90% → 5 coins |
+| **Paid before the due date** | An invoice is paid in full before its due date | 30 coins, on |
+| **Paid on the due date** | An invoice is paid in full on its due date | 20 coins, on |
+
+- Rules of different kinds add up: one lesson can pay for attendance and for its mark.
+- A mark pays from one range only, the one it falls in. A range includes its start but not its end, so a 90% mark falls in 90–100%, not 70–90%. The top range includes 100%.
+- Marks on any scale count as a percentage: 9 out of 10 is 90%. Letter marks count as A 95%, B 85%, C 75%, D 65% and F 50%.
+- Only a fully paid invoice earns. Partial payments earn nothing.
+- If wallet money pays an invoice on or before the day it was issued, it counts as paid early, because the money was there before the bill.
+
+## When coins appear
+
+- Lessons and marks earn once the lesson is completed, a few minutes after it ends. A cancelled lesson earns nothing.
+- Payments earn once the invoice is fully paid.
+- Coins show up within about 10 minutes after that, not instantly.
+- Only activity from the day coins (or a rule) were switched on earns. Earlier lessons and payments never earn, and neither does anything that happened while coins or the rule were off.
+
+## When coins are taken back
+
+Coins follow what they were paid for. If that changes, Cohort corrects the coins by itself, and the student sees the entry as **Taken back** in their history.
+
+| What changed | What happens |
+| --- | --- |
+| Attendance changed from present to late | The 5 coins for **Came to the lesson** are taken back and 3 for **Came late** are paid |
+| A mark changed from 92% to 80% | The 10 coins from the 90–100% range are taken back and 5 from the 70–90% range are paid |
+| A mark was deleted, or the lesson was cancelled | Everything it paid is taken back |
+| A refund or a void leaves the invoice not fully paid | The payment coins are taken back. If the invoice is fully paid again, they are paid again |
+
+Changing a rule's coins, switching a rule off or deleting a mark range never touches coins already paid. It only affects what is earned from then on.
+
+<Note>
+  Because coins can be taken back after a student has spent them, a balance can drop below zero. A student with a balance below zero can't buy rewards until they earn enough to get back above it.
+</Note>
+
+## What students see
+
+While coins are on, students see their balance and coins earned this month on the home screen of the Student console, plus their coin history, the rules that pay right now, and the rewards they can buy. While coins are off, students don't see coins at all. Their balances are kept for when you switch coins back on.
+
+## Related
+
+- [Set up coins](/en/admin/coins/set-up-coins)
+- [Student coins](/en/admin/students/student-coins): a student's balance, history and manual adjustments
+- [Add a reward](/en/admin/rewards/add-a-reward)
+- [Hand over or cancel a reward order](/en/admin/reward-orders/hand-over-or-cancel-an-order)

@@ -1,0 +1,86 @@
+---
+title: "Tangalarni sozlash"
+description: "Markazingiz uchun tangalarni yoqing, har bir qoida necha tanga berishini va baho oraliqlarini belgilang."
+icon: "coins"
+keywords:
+  - "ballar"
+  - "tanga berish qoidalari"
+  - "baho oraliqlari"
+  - "tangalarni yoqish"
+---
+
+import RoleHint from "/snippets/uz/role-hint.mdx";
+
+Oʻquvchilarni darslar, baholar va oʻz vaqtida toʻlov uchun ragʻbatlantirish uchun tangalarni yoqing, keyin qoidalarni markazingizga moslang. Tangalar qanday berilishi haqida [tangalar qanday ishlaydi](/uz/admin/coins/how-coins-work) sahifasida oʻqing.
+
+Standart holatda tanga sozlamalarini egasi va administrator oʻzgartira oladi. Menejer sahifani ochib, qoidalarni koʻra oladi, lekin oʻzgartira olmaydi.
+
+<RoleHint />
+
+## Tangalarni yoqing
+
+<Steps>
+  <Step title="Tangalar sahifasini oching">
+    Yon menyuda **Tangalar** boʻlimini oching.
+  </Step>
+  <Step title="Tangalarni yoqing">
+    **Oʻquvchilar uchun tangalar** kartasidagi tugmani yoqing. Kartada yoqilgan sana chiqadi, pastda esa **Tanga berish qoidalari** paydo boʻladi.
+  </Step>
+</Steps>
+
+Oʻquvchilar bugundan boshlab tanga oladi: oldingi kunlardagi darslar va toʻlovlar uchun tanga berilmaydi. Qoidalarning boshlangʻich qiymatlari [tangalar qanday ishlaydi](/uz/admin/coins/how-coins-work#nima-uchun-tanga-beriladi) sahifasida keltirilgan.
+
+## Davomat yoki toʻlov qoidasini oʻzgartiring
+
+**Davomat** va **Oʻqish toʻlovlari** boʻlimlaridagi qoidalar oʻzgarmas: har birini yoqish yoki oʻchirish va tanga miqdorini oʻzgartirish mumkin, lekin ularni qoʻshib yoki oʻchirib boʻlmaydi.
+
+<Steps>
+  <Step title="Qoidani yoqing yoki oʻchiring">
+    Qoida yonidagi tugmani bosing. Oʻzgarish darhol saqlanadi.
+  </Step>
+  <Step title="Tanga miqdorini oʻzgartiring">
+    Qoidaning **Tangalar** maydoniga yangi sonni kiriting va uning ostidagi **Saqlash** tugmasini bosing. Oʻzgarishni bekor qilish uchun **Bekor qilish** tugmasini bosing.
+  </Step>
+</Steps>
+
+Qoida faqat u yoqilgan kundan boshlab boʻlgan faollik uchun tanga beradi. Yangi tanga miqdori faqat keyingi tangalarga taʼsir qiladi.
+
+## Baho oraliqlarini sozlang
+
+**Dars baholari** boʻlimida har bir oraliq oʻziga tushgan baholar uchun tanga beradi: masalan, *90 dan 100 gacha* — 10 tanga. Oraliqlar 5 tagacha boʻlishi yoki umuman boʻlmasligi mumkin — unda baholar uchun tanga berilmaydi.
+
+<Frame>
+  <img
+    src="/images/uz/admin/set-up-coins-mark-ranges.png"
+    alt="Dars baholari boʻlimi ikki oraliq bilan: 90 dan 100 gacha 10 tanga va 70 dan 90 gacha 5 tanga; har birida tugma, tangalar maydoni va oʻchirish tugmasi bor"
+  />
+</Frame>
+
+<Steps>
+  <Step title="Oraliqlarni oʻzgartiring">
+    Oraliqning boshini, oxirini yoki **Tangalar** miqdorini oʻzgartiring yoki tugmasini oʻchiring. Eng pastki oraliqdan pastga yangi oraliq qoʻshish uchun **Oraliq qoʻshish** tugmasini bosing. Oraliqni oʻchirish uchun qatori oxiridagi savat belgili tugmani bosing.
+  </Step>
+  <Step title="Boʻshliq yoʻqligini tekshiring">
+    Oraliqlar ketma-ket, ustma-ust tushmasdan va boʻshliqsiz boʻlishi, eng yuqorisi esa 100 da tugashi kerak. Mos kelmaydigan oraliq qizil bilan belgilanadi va u qaysi sondan boshlanishi kerakligi yoziladi. Eng pastki oraliqdan past baholar uchun tanga berilmaydi.
+  </Step>
+  <Step title="Saqlang">
+    **Saqlash** tugmasini bosing. Barcha oraliqlar birga saqlanadi.
+  </Step>
+</Steps>
+
+<Note>
+  Oraliqning boshi yoki oxiri oʻzgartirilsa, u faqat bugundan boshlab tanga beradigan yangi oraliq bilan almashtiriladi. Eski oraliq allaqachon bergan tangalar, xuddi oʻchirilgan oraliq bergan tangalar kabi, oʻquvchilarda qoladi.
+</Note>
+
+## Tangalarni oʻchiring
+
+**Oʻquvchilar uchun tangalar** kartasidagi tugmani oʻchiring va **Oʻchirish** tugmasi bilan tasdiqlang.
+
+<Warning>
+  Tangalar oʻchiq paytda oʻquvchilar tanga olmaydi va ularni koʻrmaydi. Balanslar saqlanib qoladi. Tangalar oʻchiq boʻlgan davrdagi darslar, baholar va toʻlovlar uchun tanga berilmaydi — qayta yoqilgandan keyin ham.
+</Warning>
+
+## Keyingi qadamlar
+
+- Oʻquvchilar tangalarini sarflashi uchun [sovgʻa qoʻshing](/uz/admin/rewards/add-a-reward).
+- [Oʻquvchi tangalari](/uz/admin/students/student-coins): oʻquvchi balansini tekshiring yoki qoʻlda tanga qoʻshing.

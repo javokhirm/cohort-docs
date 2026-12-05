@@ -111,7 +111,8 @@ scripts/             check-i18n.mjs (locale parity), check-labels.mjs (labels vs
 - **Folders and slugs are English kebab-case**, identical in every locale:
   `admin/students/add-a-student.mdx`. The folder is the sidebar item (`students`,
   `staff`, `courses`, `rooms`, `groups`, `schedule`, `invoices`, `payments`, `fee-plans`,
-  `discounts`, `expenses`, `payroll`, `notifications`, `branches`, `leads`, `dashboard`).
+  `discounts`, `expenses`, `payroll`, `notifications`, `coins`, `rewards`,
+  `reward-orders`, `branches`, `leads`, `dashboard`).
 - The three `navigation.languages` entries list the same pages in the same order. Only
   tab and group labels differ.
 
